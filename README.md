@@ -23,7 +23,7 @@ canvas { display: block; width: 100%; height: min(82vh, 760px); }
 <main>
 <canvas id="art"></canvas>
 <div class="caption">for you ♥ my capou</div>
-<div class="hint">@alishsharma on tiktok!</div>
+<div class="hint"> I LOVE YOU!</div>
 </main>
 <script>
 (() => {
